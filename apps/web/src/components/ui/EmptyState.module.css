@@ -1,0 +1,19 @@
+.empty {
+  display: grid;
+  gap: var(--space-3);
+  place-items: start;
+  padding: var(--space-7) var(--space-5);
+  border: 1px dashed var(--line-strong);
+  border-radius: var(--radius-md);
+  background: rgba(255, 255, 255, 0.35);
+}
+
+.empty h3 {
+  font-size: 1.25rem;
+}
+
+.empty p {
+  color: var(--text-muted);
+  max-width: 42ch;
+  line-height: 1.5;
+}
